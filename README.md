@@ -2,8 +2,8 @@
 
 김주연 작가가 펴낸 책 9권을 카드뉴스 · 인포그래픽 · 플래시카드 · 랜덤 독서 퀴즈로 만나 보는 공개 웹사이트입니다.
 
-- 라이브 주소: https://01030243529g.github.io/book-quiz-library/
-- 책별 바로가기: `https://01030243529g.github.io/book-quiz-library/?book=<slug>`
+- 라이브 주소: https://01030243529g.github.io/kim-ju-yeon/
+- 책별 바로가기: `https://01030243529g.github.io/kim-ju-yeon/?book=<slug>`
 
 ## 수록 도서 (9권)
 
