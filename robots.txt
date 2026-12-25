@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://01030243529g.github.io/book-quiz-library/sitemap.xml
