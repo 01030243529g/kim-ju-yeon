@@ -28,7 +28,10 @@
 
 ## 수정 방법
 
-1. 이 저장소에서 `index.html`을 고칩니다.
-2. `main` 브랜치에 커밋·푸시하면 GitHub Pages가 1~2분 안에 자동 반영합니다.
+이 저장소의 GitHub Pages는 **`gh-pages` 브랜치 루트**에서 배포됩니다 (`main`과 내용이 같은 사본).
+
+1. `main` 브랜치에서 `index.html`을 고치고 커밋합니다.
+2. `git push origin main` 후 `git push origin main:gh-pages` 로 배포 브랜치도 함께 갱신합니다.
+3. 1~2분 안에 https://01030243529g.github.io/kim-ju-yeon/ 에 반영됩니다.
 
 검색 노출용 설정: `<title>`, `meta description/keywords`, `canonical`, OpenGraph, Twitter 카드, JSON-LD(`WebSite`, 9권 `ItemList`), `robots.txt`, `sitemap.xml`이 들어 있습니다.
