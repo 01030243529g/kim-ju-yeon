@@ -182,11 +182,28 @@
       font-size: 16px;
       line-height: 1.55;
       color: var(--ink);
+      /* 배경은 문서 전체 높이에 깔려 위쪽 세이지빛 라디얼이 아래 한지 크림빛으로 끊김 없이 이어진다 */
       background:
-        radial-gradient(120% 50% at 50% 0%, rgba(218, 232, 224, 0.82) 0%, rgba(251, 248, 243, 0) 62%),
+        radial-gradient(120% 50vh at 50% 0%, rgba(218, 232, 224, 0.82) 0%, rgba(251, 248, 243, 0) 62%),
         linear-gradient(180deg, var(--bg-top) 0%, #F8F2E8 55%, var(--bg-bottom) 100%);
-      background-attachment: fixed;
+      background-attachment: scroll;
       overflow-x: hidden;
+    }
+
+    /* 은은한 한지(韓紙) 섬유질 질감 — 화면에 고정된 반투명 레이어 */
+    body::before {
+      content: "";
+      position: fixed;
+      inset: 0;
+      pointer-events: none;
+      z-index: 0;
+      opacity: 0.42;
+      background-image:
+        radial-gradient(rgba(130, 110, 82, 0.06) 1px, transparent 0),
+        radial-gradient(rgba(165, 145, 112, 0.045) 1px, transparent 0),
+        url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='220' height='220' viewBox='0 0 220 220'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 0.58  0 0 0 0 0.51  0 0 0 0 0.40  0 0 0 0.14 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3Cpath d='M12 34c22-4 38 6 62 1M130 18c18 5 42-2 68 3M24 112c30 2 52-7 86-1M118 148c28-5 56 4 82 0M18 192c34-3 66 5 94-1M142 86c22 3 38-4 58 2' stroke='rgba(155,134,102,0.16)' stroke-width='0.8' fill='none'/%3E%3C/svg%3E");
+      background-size: 28px 28px, 44px 44px, 220px 220px;
+      background-position: 0 0, 14px 18px, 0 0;
     }
 
     button, input {
@@ -215,6 +232,8 @@
     }
 
     .app {
+      position: relative;
+      z-index: 1;
       width: 100%;
       max-width: 680px;
       margin: 0 auto;
@@ -2241,6 +2260,7 @@
 
     @media (min-width: 600px) {
       .app {
+        max-width: 712px;
         padding: 30px 22px calc(44px + env(safe-area-inset-bottom));
       }
 
@@ -2250,7 +2270,7 @@
 
       .book-grid {
         grid-template-columns: repeat(3, minmax(0, 1fr));
-        gap: 16px;
+        gap: 32px;
       }
 
       .hub-head {
